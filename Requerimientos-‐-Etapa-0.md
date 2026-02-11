@@ -1,5 +1,3 @@
-# Huerto Inteligente – Requerimientos Completos
-
 > Documento de planeación estratégica.
 > Estos requerimientos no forman parte obligatoria del MVP actual, pero sirven como base para futuras versiones del producto.
 
